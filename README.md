@@ -34,8 +34,9 @@
 .\.venv\Scripts\python.exe -m uyap_converter.cli taslak.docx --to pdf
 ```
 
-## Lisans ve Telif Hakkı
+## Lisans ve Bağımsızlık Feragatnamesi
 
-Copyright (c) 2026 Cem Yurdakul — Tüm hakları saklıdır (*All Rights Reserved*).  
-Bu depo inceleme ve portföy amaçlı paylaşılmıştır; yazılı izin olmaksızın ticari kullanım, yeniden dağıtım veya türev ürün oluşturma yasaktır.
+- **Lisans:** Bu proje [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE) ile açık kaynak olarak lisanslanmıştır (`PyMuPDF` bağımlılığı ile tam lisans uyumludur).
+- **Feragatname:** `UYAP-Converter`, T.C. Adalet Bakanlığı veya UYAP ile herhangi bir resmî bağı bulunmayan bağımsız bir dosya biçimi dönüştürücüsüdür. "UYAP" ifadesi yalnızca `.udf` dosya formatının teknik uyumluluğunu belirtmek amacıyla kullanılmıştır.
+
 
