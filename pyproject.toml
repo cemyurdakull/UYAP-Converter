@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uyap-converter"
+version = "1.0.0"
+description = "UYAP (.udf) <-> Word (.docx) / PDF / Markdown / HTML biçim korumalı dönüştürücü"
+requires-python = ">=3.10"
+dependencies = [
+    "python-docx>=1.1.0",
+    "lxml>=5.0.0",
+    "pillow>=10.0.0",
+    "reportlab>=4.0.0",
+    "pymupdf>=1.24.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
